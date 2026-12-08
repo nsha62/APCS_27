@@ -42,7 +42,7 @@ class starter {
 		The printsArray method prints the entire array given.
 	*/
 	public static void printsArray(String[] arr){
-
+		System.out.print(arr);
 	}
 
 
@@ -50,6 +50,7 @@ class starter {
 		The printsArrayBack method prints the entire array given in opposite order.
 	*/
 	public static void printsArrayBack(String[] arr){
+		System,out,print()
 
 	}
 
